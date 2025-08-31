@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Input Overlay (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Input Overlay (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

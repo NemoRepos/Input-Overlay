@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.vspscc
+*.vsscc
+*.suo
+*.user
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+
+# Visual Studio Code
+.vscode/
+
+# Build and temporary files
+*.exe
+*.dll
+*.pdb
+*.lib
+*.log
+*.tmp
+*.bak
+*~
+[Tt]est[Rr]esults/
+
+# WinUI specific
+*.pri
