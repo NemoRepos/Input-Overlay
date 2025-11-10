@@ -6,7 +6,7 @@ A C# WinUI application that monitors and displays which processes are using the 
 
 * Real-time display of processes accessing privacy devices.
 * Uses the NAudio library to monitor audio device usage.
-* Built with modern WinUI for a native Windows look and feel.
+* Built using WinUI.
 
 ## Prerequisites
 
